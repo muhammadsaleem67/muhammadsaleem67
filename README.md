@@ -130,10 +130,10 @@ I am a <strong>Computer Science Student</strong> at the University of Sindh, spe
 <h2 align="center">📫 Let's Connect</h2>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/yourusername/">
+  <a href="https://www.linkedin.com/in/muhammad-saleem-junejo/">
     <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8&borderColor=1E40AF" />
   </a>
-  <a href="mailto:your-email@gmail.com">
+  <a href="mailto:srsaleemjunejobusiness@gmail.com">
     <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8&borderColor=1E40AF" />
   </a>
   <a href="https://github.com/muhammadsaleem67">
