@@ -1,11 +1,11 @@
 <div id="top"></div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=220&section=header&text=MUHAMMAD%20SALEEM&fontSize=50&fontColor=E2E8F0&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20|%20Business%20Intelligence%20|%20Java%20|%20AI&descAlignY=55&descAlign=50" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=220§ion=header&text=MUHAMMAD%20SALEEM&fontSize=50&fontColor=E2E8F0&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20|%20Business%20Intelligence%20|%20Java%20|%20AI&descAlignY=55&descAlign=50" width="100%" />
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Building+Intelligent+Data+Pipelines;Developing+Robust+Java+Applications;Extracting+Insights+with+Business+Intelligence;Leveraging+AI+for+Real-World+Solutions" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8¢er=true&vCenter=true&width=800&lines=Building+Intelligent+Data+Pipelines;Developing+Robust+Java+Applications;Extracting+Insights+with+Business+Intelligence;Leveraging+AI+for+Real-World+Solutions" />
 </p>
 
 ---
@@ -68,6 +68,48 @@ I am a <strong>Computer Science Student</strong> at the University of Sindh, spe
 <h2 align="center">🚀 Featured Initiatives & Projects</h2>
 
 <table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/muhammadsaleem67/RAG-Based-Resume-Screener">RAG-Based Resume Screener</a></h3>
+      <p>Production-ready Retrieval-Augmented Generation (RAG) resume screening engine and interactive dashboard powered by FastAPI, Qdrant Vector DB, and FastEmbed.</p>
+      <img src="https://img.shields.io/badge/FastAPI-2563EB?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/Qdrant_RAG-1E40AF?style=for-the-badge"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/muhammadsaleem67/agentaudit-datashield">AgentAudit DataShield</a></h3>
+      <p>Open-source observability engine for AI pipelines that automatically detects statistical data drift, schema breaks, and sensitive PII leaks before production.</p>
+      <img src="https://img.shields.io/badge/AI_Observability-2563EB?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/Data_Security-1E40AF?style=for-the-badge"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧬 <a href="https://github.com/muhammadsaleem67/MutationLens">MutationLens</a></h3>
+      <p>Interactive protein variant explorer to compare reference and variant sequences, visualize changed residues in 3D, and inspect UniProt and RCSB records.</p>
+      <img src="https://img.shields.io/badge/TypeScript-2563EB?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/Bioinformatics-1E40AF?style=for-the-badge"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎙️ <a href="https://github.com/muhammadsaleem67/OIBSIP-Python-Task1-Voice_Assitant">Python AI Voice Assistant</a></h3>
+      <p>Modular Python voice assistant featuring speech recognition, offline text-to-speech, task automation, and live API integrations for weather and NLP queries.</p>
+      <img src="https://img.shields.io/badge/Python-2563EB?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/NLP_Automation-1E40AF?style=for-the-badge"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📋 <a href="https://github.com/muhammadsaleem67/Students-Attendance-Project">Students Attendance System</a></h3>
+      <p>Modern attendance management platform with role-based access for admins and students, automated percentage tracking, and custom CSV/PDF report generation.</p>
+      <img src="https://img.shields.io/badge/PHP-2563EB?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/Full_Stack-1E40AF?style=for-the-badge"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⏱️ <a href="https://github.com/muhammadsaleem67/Daily-Discipline-Tracker">Daily Discipline Tracker</a></h3>
+      <p>Local-first, single-file web application designed for tracking daily routines, habits, and prayer-linked schedules directly in the browser.</p>
+      <img src="https://img.shields.io/badge/HTML5-2563EB?style=for-the-badge"/>
+      <img src="https://img.shields.io/badge/Local_First-1E40AF?style=for-the-badge"/>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>📊 Financial Alpha Generation</h3>
@@ -148,7 +190,3 @@ I am a <strong>Computer Science Student</strong> at the University of Sindh, spe
     <img src="https://img.shields.io/badge/Back%20to%20Top%20⬆️-2563EB?style=for-the-badge&logoColor=white"/>
   </a>
 </p>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=120&section=footer" width="100%"/>
-</div>
